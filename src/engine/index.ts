@@ -1,0 +1,10 @@
+export { verifyProject } from "./verify"
+export type { VerificationInput, VerificationResult, WhatsAppResult, PhotoInput } from "./types"
+
+export { detectProblem } from "./checks/problem-detection"
+export { detectCompletion } from "./checks/completion-detection"
+export { matchLocation } from "./checks/location-match"
+export { checkAuthenticity } from "./checks/image-authenticity"
+export { identifyMaterials } from "./checks/material-identification"
+export { estimateCost } from "./checks/cost-estimation"
+export { calculateTrustScore } from "./trust-score"
